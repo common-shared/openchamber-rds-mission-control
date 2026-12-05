@@ -1,6 +1,6 @@
 {
   "$schema": ".claude/skills/repository-documentation/schemas/consumer-config.schema.json",
-  "rds_version": "0.8.11",
+  "rds_version": "0.8.12",
   "opt_in": true,
   "enabled_types": [
     "architecture",
